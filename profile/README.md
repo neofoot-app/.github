@@ -1,40 +1,71 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Brasfoot-Next/.github/main/profile/logo.png" width="220" alt="Brasfoot 2027" />
+  <img src="https://raw.githubusercontent.com/neofoot-app/.github/main/profile/logo.png" width="150" alt="NeoFoot" />
 </p>
 
-# Brasfoot 2027
+<h1 align="center">NeoFoot</h1>
 
-O Brasfoot 2027 é a evolução do clássico gerenciador de futebol. O objetivo é manter a dinâmica viciante de sempre, com partidas rápidas e progressão direta de temporadas, trazendo recursos modernos de gestão e dados abertos para toda a comunidade.
+<p align="center">
+  <strong>A evolução moderna, gratuita e de código aberto do clássico Brasfoot.</strong><br />
+  Jogue direto no navegador ou no computador — com campo 2D ao vivo, modo online e banco de dados aberto.
+</p>
 
-## O Projeto
+<p align="center">
+  <a href="https://neofoot.app">Site oficial</a> ·
+  <a href="https://play.neofoot.app">Jogar agora</a> ·
+  <a href="https://github.com/neofoot-app/neofoot/releases">Baixar para PC</a> ·
+  <a href="https://discord.gg/Hf6BXCdGzK">Comunidade no Discord</a>
+</p>
 
-O projeto recria o jogo com paridade matemática nas fórmulas clássicas e adiciona sistemas que trazem desafios reais para quem quer comandar um clube a longo prazo.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/neofoot-app/.github/main/profile/rodada-ao-vivo.png" width="860" alt="Partida ao vivo no NeoFoot" />
+</p>
 
-### O que muda no jogo
+## Sobre o projeto
 
-* **Gestão de Clube Completa:** Categorias de base com evolução real de promessas, comissão técnica com impacto no elenco, negociação de patrocínios, ampliação de estádio setor por setor e finanças detalhadas.
-* **Competições e Calendário:** Calendário com estaduais completos, copas nacionais, torneios continentais e o Super Mundial de Clubes com 32 equipes a cada quatro temporadas.
-* **Mercado Realista:** Janelas de transferências abertas e fechadas, propostas de empréstimo com opção de compra e inteligência artificial ativa negociando atletas.
-* **Disponibilidade:** Versão nativa para computador em Linux, Windows e macOS, além de rodar direto pelo navegador.
-* **Compatibilidade Histórica:** Os saves clássicos continuam utilizáveis. O importador integrado lê arquivos com extensão s22 e converte sua carreira para a nova versão.
+O **NeoFoot** (evolução do antigo *Brasfoot Next* / *Brasfoot 2027*) recria a essência viciante dos gerenciadores clássicos de futebol — partidas rápidas, decisões diretas e progressão ágil de temporadas — somada a sistemas profundos de gestão, interface moderna e código aberto em Rust.
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/neofoot-app/.github/main/profile/escalacao.png" alt="Escalação tática no NeoFoot" />
+      <br /><sub><strong>Escalação no gramado</strong> — uniformes reais, funções e táticas salvas</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/neofoot-app/.github/main/profile/estadio.png" alt="Gestão de estádio e bilheteria no NeoFoot" />
+      <br /><sub><strong>Estádio e finanças</strong> — setores, ingressos por competição e patrocínios</sub>
+    </td>
+  </tr>
+</table>
+
+### O que você encontra no NeoFoot
+
+- **Gestão completa de clube:** categorias de base Sub-20 com peneiras, clubes satélite, comissão técnica, olheiros, patrocínios, ampliação de estádio setor por setor, finanças detalhadas e Hall da Fama.
+- **Competições do Brasil e do mundo:** 48 ligas nacionais, todos os 27 campeonatos estaduais do Brasil, Série D com 96 clubes, Libertadores, Champions League com 36 clubes, 224 seleções e Super Mundial de Clubes.
+- **Modo online para até 8 amigos:** salas públicas ou privadas no navegador ou no PC, rodada ao vivo compartilhada, chat em tempo real e negociações diretas entre técnicos.
+- **Mercado realista:** janelas de transferências, compra direta, leilão, empréstimos com opção de compra e IA ativa negociando jogadores.
+- **Jogue onde quiser:** grátis no navegador em [play.neofoot.app](https://play.neofoot.app) ou nativo para Linux, Windows e macOS com atualização automática.
+- **Compatibilidade clássica:** importe carreiras antigas do Brasfoot (`.s22`) diretamente para o formato nativo do NeoFoot (`.bfn`).
+
+---
 
 ## Repositórios
 
-O ecossistema é dividido em dois repositórios complementares:
+### [neofoot](https://github.com/neofoot-app/neofoot)
+O aplicativo e motor do jogo em Rust. Inclui a interface moderna (`egui`), campo 2D ao vivo, simulação de partidas minuto a minuto, modo multijogador, editor integrado de times/ligas e importador de saves.
 
-### [brasfoot-next](https://github.com/Brasfoot-Next/brasfoot-next)
-O aplicativo e motor do jogo. Contém todo o código da interface visual, simulação de partidas minuto a minuto, inteligência artificial de transferências, sistemas de gestão de clube e leitor de saves.
+### [database](https://github.com/neofoot-app/database)
+O banco de dados oficial e aberto de futebol, em arquivos de texto simples (`TOML` e `CSV`) e imagens (`PNG`):
+- **1.559 clubes** e **44.380+ jogadores**
+- **48 ligas nacionais** e todos os **27 estaduais do Brasil**
+- **Escudos, uniformes e troféus** catalogados
+- **224 seleções nacionais**
 
-### [database](https://github.com/Brasfoot-Next/database)
-O banco de dados oficial e aberto de futebol. Todos os dados são organizados em formatos simples de texto legíveis em planilhas ou editores comuns:
-* Mais de 1200 clubes em 132 países.
-* Mais de 34000 jogadores com atributos revisados.
-* Ligas nacionais e todos os 27 campeonatos estaduais do Brasil.
-* Mais de 1100 escudos e quase 3000 uniformes catalogados.
-* Galeria de troféus das principais competições.
+---
 
-## Integração e Patches
+## Patches da comunidade
 
-O jogo consome este banco de dados de maneira nativa. Na inicialização, a tela de Patches sincroniza o conteúdo oficial automaticamente.
+O NeoFoot sincroniza o banco oficial automaticamente pela tela **Patches**. Qualquer pessoa pode criar um patch com novos elencos, ligas ou clubes em um repositório GitHub e colar o link dentro do jogo — as alterações são empilhadas sobre o banco oficial sem precisar mexer em arquivos manualmente.
 
-Qualquer pessoa pode criar seu próprio patch com novos elencos ou ligas customizadas. Basta criar um repositório no GitHub com os arquivos alterados e colar o link na tela de Patches do jogo. O sistema empilha as modificações por cima do banco oficial sem necessidade de instalar arquivos manualmente.
+---
+
+<sub>NeoFoot · Evolução open source do Brasfoot / Brasfoot 2027 · <a href="https://neofoot.app">neofoot.app</a></sub>
