@@ -6,14 +6,14 @@
 
 <p align="center">
   <strong>A evolução moderna, gratuita e de código aberto do clássico Brasfoot.</strong><br />
-  Jogue direto no navegador ou no computador — com campo 2D ao vivo, modo online e banco de dados aberto.
+  Jogue direto no navegador ou no computador, com campo 2D ao vivo, modo online e banco de dados aberto.
 </p>
 
 <p align="center">
   <a href="https://neofoot.app">Site oficial</a> ·
   <a href="https://play.neofoot.app">Jogar agora</a> ·
   <a href="https://github.com/neofoot-app/neofoot/releases">Baixar para PC</a> ·
-  <a href="https://discord.gg/Hf6BXCdGzK">Comunidade no Discord</a>
+  <a href="https://discord.gg/Hf6BXCdGzK">Discord</a>
 </p>
 
 <p align="center">
@@ -22,17 +22,17 @@
 
 ## Sobre o projeto
 
-O **NeoFoot** (evolução do antigo *Brasfoot Next* / *Brasfoot 2027*) recria a essência viciante dos gerenciadores clássicos de futebol — partidas rápidas, decisões diretas e progressão ágil de temporadas — somada a sistemas profundos de gestão, interface moderna e código aberto em Rust.
+O **NeoFoot** (evolução do antigo *Brasfoot Next* / *Brasfoot 2027*) recria a essência viciante dos gerenciadores clássicos de futebol, com partidas rápidas, decisões diretas e progressão ágil de temporadas, somada a sistemas profundos de gestão, interface moderna e código aberto em Rust.
 
 <table>
   <tr>
     <td width="50%" align="center">
       <img src="https://raw.githubusercontent.com/neofoot-app/.github/main/profile/escalacao.png" alt="Escalação tática no NeoFoot" />
-      <br /><sub><strong>Escalação no gramado</strong> — uniformes reais, funções e táticas salvas</sub>
+      <br /><sub><strong>Escalação no gramado:</strong> uniformes reais, funções e táticas salvas</sub>
     </td>
     <td width="50%" align="center">
       <img src="https://raw.githubusercontent.com/neofoot-app/.github/main/profile/estadio.png" alt="Gestão de estádio e bilheteria no NeoFoot" />
-      <br /><sub><strong>Estádio e finanças</strong> — setores, ingressos por competição e patrocínios</sub>
+      <br /><sub><strong>Estádio e finanças:</strong> setores, ingressos por competição e patrocínios</sub>
     </td>
   </tr>
 </table>
@@ -51,7 +51,7 @@ O **NeoFoot** (evolução do antigo *Brasfoot Next* / *Brasfoot 2027*) recria a 
 ## Repositórios
 
 ### [neofoot](https://github.com/neofoot-app/neofoot)
-O aplicativo e motor do jogo em Rust. Inclui a interface moderna (`egui`), campo 2D ao vivo, simulação de partidas minuto a minuto, modo multijogador, editor integrado de times/ligas e importador de saves.
+O aplicativo e motor do jogo em Rust. Inclui a interface moderna (`egui`), campo 2D ao vivo, simulação de partidas minuto a minuto, modo multijogador, editor integrado de times e ligas e importador de saves.
 
 ### [database](https://github.com/neofoot-app/database)
 O banco de dados oficial e aberto de futebol, em arquivos de texto simples (`TOML` e `CSV`) e imagens (`PNG`):
@@ -64,8 +64,8 @@ O banco de dados oficial e aberto de futebol, em arquivos de texto simples (`TOM
 
 ## Patches da comunidade
 
-O NeoFoot sincroniza o banco oficial automaticamente pela tela **Patches**. Qualquer pessoa pode criar um patch com novos elencos, ligas ou clubes em um repositório GitHub e colar o link dentro do jogo — as alterações são empilhadas sobre o banco oficial sem precisar mexer em arquivos manualmente.
+O NeoFoot sincroniza o banco oficial automaticamente pela tela **Patches**. Qualquer pessoa pode criar um patch com novos elencos, ligas ou clubes em um repositório GitHub e colar o link dentro do jogo. As alterações são empilhadas sobre o banco oficial sem precisar mexer em arquivos manualmente.
 
 ---
 
-<sub>NeoFoot · Evolução open source do Brasfoot / Brasfoot 2027 · <a href="https://neofoot.app">neofoot.app</a></sub>
+<sub>NeoFoot · Evolução open source do Brasfoot / Brasfoot 2027 · <a href="https://neofoot.app">neofoot.app</a> · <a href="https://discord.gg/Hf6BXCdGzK">Discord</a></sub>
